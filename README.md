@@ -1,0 +1,1 @@
+# teardown-FeriaVoz-objeto.
